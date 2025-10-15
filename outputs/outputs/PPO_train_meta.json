@@ -1,0 +1,6 @@
+{
+  "algo": "PPO",
+  "seed": 43,
+  "total_timesteps_done": 50000,
+  "elapsed_sec": 86.53437781333923
+}
